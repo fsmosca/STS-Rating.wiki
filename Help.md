@@ -1,10 +1,10 @@
 ## Help
 
 ```
-PS F:\Github\STS-Rating> python sts_rating.py --help
-STS Rating v14.1
+PS F:\Github\STS-Rating> python sts_rating.py -h
+STS Rating v14.2
 
-option --help not recognized
+option -h requires argument
 Usage:
 program -f <epdfile> -e <engname> -t <numthreads> --movetime <timeinms>
 
@@ -23,6 +23,7 @@ Options:
 --proto <string, uci or wb>, protocol the engine supports
 --san, will read engine move in SAN format, only for WB engines
 --contempt, for uci engines that supports such option
+--maxpoint, the max point in the position, default is 10
 
 Example:
 Ex1. Analyze test.epd with 2 threads and 128 MB hash, at 3s/pos using sf 6.exe
