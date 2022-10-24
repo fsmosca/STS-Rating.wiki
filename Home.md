@@ -152,3 +152,54 @@ STS 15: Avoid Pointless Exchange
 4. STS 02, 87.8%, "Open Files and Diagonals"
 5. STS 07, 87.9%, "Offer of Simplification"
 ```
+
+#### CT800
+
+```
+STS Rating v14.1
+Engine: CT800 V1.44 64 bit
+Hash: 32, Threads: 1, time/pos: 0.100s
+
+Number of positions in ./epd/STS1-STS15_LAN_v4.epd: 1500
+Max score = 1500 x 10 = 15000
+Test duration: 00h:01m:23s
+Expected time to finish: 00h:03m:15s
+
+  STS ID   STS1   STS2   STS3   STS4   STS5   STS6   STS7   STS8   STS9  STS10  STS11  STS12  STS13  STS14  STS15    ALL
+  NumPos    100    100    100    100    100    100    100    100    100    100    100    100    100    100    100   1500
+ BestCnt     50     31     33     36     48     44     32     20     26     53     25     47     46     45     37    573
+   Score    696    573    606    605    725    897    605    447    520    773    584    712    726    719    702   9890
+Score(%)   69.6   57.3   60.6   60.5   72.5   89.7   60.5   44.7   52.0   77.3   58.4   71.2   72.6   71.9   70.2   65.9
+```
+```
+:: STS ID and Titles ::
+STS 01: Undermining
+STS 02: Open Files and Diagonals
+STS 03: Knight Outposts
+STS 04: Square Vacancy
+STS 05: Bishop vs Knight
+STS 06: Re-Capturing
+STS 07: Offer of Simplification
+STS 08: Advancement of f/g/h Pawns
+STS 09: Advancement of a/b/c Pawns
+STS 10: Simplification
+STS 11: Activity of the King
+STS 12: Center Control
+STS 13: Pawn Play in the Center
+STS 14: Queens and Rooks to the 7th rank
+STS 15: Avoid Pointless Exchange
+
+:: Top 5 STS with high result ::
+1. STS 06, 89.7%, "Re-Capturing"
+2. STS 10, 77.3%, "Simplification"
+3. STS 13, 72.6%, "Pawn Play in the Center"
+4. STS 05, 72.5%, "Bishop vs Knight"
+5. STS 14, 71.9%, "Queens and Rooks to the 7th rank"
+
+:: Top 5 STS with low result ::
+1. STS 08, 44.7%, "Advancement of f/g/h Pawns"
+2. STS 09, 52.0%, "Advancement of a/b/c Pawns"
+3. STS 02, 57.3%, "Open Files and Diagonals"
+4. STS 11, 58.4%, "Activity of the King"
+5. STS 04, 60.5%, "Square Vacancy"
+```
