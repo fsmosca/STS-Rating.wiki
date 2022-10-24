@@ -17,7 +17,8 @@ Expected time to finish: 00h:03m:15s
  BestCnt     50     43     50     42     58     57     46     47     33     65     48     49     53     51     40    732
    Score    733    712    716    693    811    914    720    739    630    869    737    811    767    801    712  11365
 Score(%)   73.3   71.2   71.6   69.3   81.1   91.4   72.0   73.9   63.0   86.9   73.7   81.1   76.7   80.1   71.2   75.8
-
+```
+```
 :: STS ID and Titles ::
 STS 01: Undermining
 STS 02: Open Files and Diagonals
@@ -67,7 +68,8 @@ Expected time to finish: 00h:03m:15s
  BestCnt     21     22     27     36     55     42     21     18     25     49     18     31     28     35     26    454
    Score    463    489    534    594    737    849    490    384    487    718    508    576    496    610    632   8567
 Score(%)   46.3   48.9   53.4   59.4   73.7   84.9   49.0   38.4   48.7   71.8   50.8   57.6   49.6   61.0   63.2   57.1
-
+```
+```
 :: STS ID and Titles ::
 STS 01: Undermining
 STS 02: Open Files and Diagonals
@@ -117,7 +119,8 @@ Expected time to finish: 00h:03m:15s
  BestCnt     74     66     76     74     86     70     65     66     64     73     65     69     73     72     59   1052
    Score    928    878    909    921    954    950    879    872    838    925    875    903    906    899    893  13530
 Score(%)   92.8   87.8   90.9   92.1   95.4   95.0   87.9   87.2   83.8   92.5   87.5   90.3   90.6   89.9   89.3   90.2
-
+```
+```
 :: STS ID and Titles ::
 STS 01: Undermining
 STS 02: Open Files and Diagonals
